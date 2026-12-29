@@ -72,3 +72,16 @@ html[data-theme="dark"] .footer-brand img{filter:invert(1)}
  .field-image img.campaign-shell{object-position:68% center}
  .brand .wing{width:20px}.hero-mark .wing{width:35px}
 }
+
+/* Portrait campaign photograph: preserve the jacket artwork and keep copy off the garment. */
+.field-image.field-colorblock{display:flex;justify-content:flex-end;background:#1c2528}
+.field-colorblock>img.campaign-image{width:53%;height:100%;object-fit:cover;object-position:center 35%;filter:none}
+.field-colorblock:after{background:linear-gradient(90deg,#1c2528 43%,rgba(28,37,40,.3) 52%,transparent 62%)}
+.field-colorblock .field-quote{max-width:40vw}
+.field-colorblock .field-quote h2{font-size:clamp(40px,5.4vw,82px)}
+@media(max-width:800px){
+ .field-colorblock>img.campaign-image{width:100%;object-position:52% 28%}
+ .field-colorblock:after{background:linear-gradient(0deg,rgba(13,18,19,.91),rgba(13,18,19,.22) 35%,transparent 60%)}
+ .field-colorblock .field-quote{top:auto;bottom:25px;transform:none;max-width:calc(100% - 40px)}
+ .field-colorblock .field-quote h2{font-size:clamp(32px,8vw,47px)}
+}
