@@ -51,3 +51,24 @@ html[data-theme="dark"] .submit{color:#0b0c0e}
 html[data-theme="dark"] input,html[data-theme="dark"] select{border-bottom-color:#3a3d42}
 html[data-theme="dark"] .footer-brand img{filter:invert(1)}
 @media(max-width:800px){html[data-theme="dark"] .site-nav{background:#0e0f11}.site-nav .theme-toggle{border-left:0;padding:14px 0 0;margin-left:0;opacity:.7}}
+
+/* Release 01 editorial photo crops; existing section geometry and interactions unchanged. */
+.hero>img.campaign-image,.hero>img[src="assets/img/portrait.jpg"]{filter:saturate(.92) brightness(.92)}
+.product-visual img.campaign-image,.collection-item .thumb.campaign-image{filter:saturate(.96)}
+.field-image img.campaign-image{filter:saturate(.94) brightness(.83)}
+.hero>img.campaign-cover{object-position:38% center}
+.hero>img.campaign-polo-coast{object-position:36% center}
+.hero>img.campaign-walk{object-position:39% center}
+.hero>img[src="assets/img/portrait.jpg"]{object-position:37% center}
+.product-visual img.campaign-polo{object-position:50% 36%}
+.product-visual img.campaign-clubhouse{object-position:28% center}
+.field-image img.campaign-shell{object-position:72% center}
+.brand .wing{width:28px}.footer-brand .wing{width:26px}.hero-mark .wing{width:43px}
+@media(max-width:800px){
+ .hero>img.campaign-cover{object-position:32% center}
+ .hero>img.campaign-polo-coast{object-position:35% center}
+ .hero>img.campaign-walk{object-position:33% center}
+ .hero>img[src="assets/img/portrait.jpg"]{object-position:31% center}
+ .field-image img.campaign-shell{object-position:68% center}
+ .brand .wing{width:20px}.hero-mark .wing{width:35px}
+}
